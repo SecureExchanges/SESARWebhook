@@ -59,8 +59,8 @@
       <HintPath>..\packages\libphonenumber-csharp.8.13.45\lib\netstandard2.0\PhoneNumbers.dll</HintPath>
       <Private>True</Private>
     </Reference>
-    <Reference Include="SecureExchangesSDK, Version=26.2.26.1, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>..\packages\SecureExchanges.26.2.26.1\lib\net462\SecureExchangesSDK.dll</HintPath>
+    <Reference Include="SecureExchangesSDK, Version=26.4.2.1, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\SecureExchanges.26.4.2.1\lib\net462\SecureExchangesSDK.dll</HintPath>
     </Reference>
     <Reference Include="System" />
     <Reference Include="System.Collections.Immutable, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">

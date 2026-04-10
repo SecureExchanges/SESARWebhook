@@ -1,9 +1,5 @@
 using Newtonsoft.Json;
-using SecureExchangesSDK.Helpers;
-using SecureExchangesSDK.Models.Messenging;
 using SecureExchangesSDK.Models.Transport;
-using SESARWebHook.Connectors.FileSystem;
-using SESARWebHook.Core.Configuration;
 using SESARWebHook.Core.Models;
 using System.Collections.Generic;
 using System.Configuration;
