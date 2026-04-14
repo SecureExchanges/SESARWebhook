@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet sln:*)",
+      "Bash(dotnet build:*)",
+      "Bash(grep -r \"HintPath\\\\|SecureExchangesSDK\" SESARWebHook.*.NetCore/*.csproj)",
+      "Bash(dotnet test:*)",
+      "Bash(grep -r \"HintPath\" NetCore/*/*.csproj)",
+      "Bash(python3 -c ':*)",
+      "Bash(grep \"HintPath\" NetCore/*/*.csproj)"
+    ]
+  }
+}
